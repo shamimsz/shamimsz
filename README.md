@@ -128,17 +128,6 @@ Git, GitHub, Docker, Linux, Streamlit, Pytest
 
 ---
 
-## 🔬 Engineering & Research Approach
-
-I focus on building systems that are:
-
-* **Measurable:** evaluated using clear metrics (e.g., RMSE, MAE, ranking metrics)
-* **Reproducible:** experiments can be rerun and independently validated
-* **Explainable:** system behavior is interpretable rather than black-box only
-* **System-oriented:** combining machine learning models with software architecture
-
----
-
 ## 📫 Contact
 
 * Portfolio: [https://shamimsz.github.io/](https://shamimsz.github.io/)
