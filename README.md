@@ -8,21 +8,11 @@ I build software that combines engineering discipline with clear evaluation and 
 
 ## 🎯 Focus Areas
 
-* Machine Learning & Recommender Systems
-* Data Science & Applied Analytics
-* Backend Systems for Data-Driven Applications
-* Full-Stack Web Development
-* Software Architecture
-* Research-Oriented Machine Learning Systems
-
----
-
-## 🌱 Current Focus
-
 I am actively strengthening my background in:
 
-* Advanced Machine Learning concepts
-* Data Structures & Algorithms
+* Machine Learning & Recommender Systems
+* Data Science & Applied Analytics
+* Research-Oriented Machine Learning Systems
 * Evaluation methods for ML systems
 * Scalable system design for data-intensive applications
 * German language (A2 → B1)
@@ -146,17 +136,6 @@ I focus on building systems that are:
 * **Reproducible:** experiments can be rerun and independently validated
 * **Explainable:** system behavior is interpretable rather than black-box only
 * **System-oriented:** combining machine learning models with software architecture
-
----
-
-## 🎓 Academic Goals
-
-I am applying for Master’s programs in Europe with a focus on:
-
-* Computer Science
-* Data Science
-* Machine Learning
-* Intelligent Systems
 
 ---
 
