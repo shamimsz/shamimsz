@@ -1,4 +1,4 @@
-# Hi, I'm Shamim 👋
+# Hey, I'm Shamim 👋
 
 Bachelor's graduate in Computer Engineering from IAUCTB with a focus on machine learning, recommender systems, backend engineering, and data-driven software systems.
 
@@ -23,7 +23,7 @@ I am actively strengthening my background in:
 
 ### Backend Developer — Ofogh360 Team
 
-*Nov 2025 – Present*
+*October 2025 – Present*
 
 Backend development for a computer-vision-based retail analytics platform focused on shelf image annotation, product identification workflows, and business reporting.
 
